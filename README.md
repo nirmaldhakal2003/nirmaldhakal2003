@@ -1,25 +1,22 @@
 <!-- Title -->
-<h1 align="center">Hi 👋, I'm Nirmal Dhakal!</h1>
-<h3 align="center">Web Developer | Backend Developer | UI/UX & Graphics Designer</h3>
+<h1 align="center">Hello 🌎! It's me Nirmal Dhakal!</h1>
+<h3 align="center">Full Stack Developer | UI/UX & Graphics Designer</h3>
 
 ---
 
 
 
-## 💼 About Me
-- 👋 I’m a passionate **Web & Backend Developer** from **Nepal**
-- 🧠 Currently studying **B.Sc. CSIT**
-- 💻 Skilled in **JavaScript, Node.js, HTML, CSS**
-- 🎨 Also into **UI/UX and Graphic Design**
-- 🚀 I build real-world projects & solutions using modern technologies
-
----
+## About Me
+-  I’m a passionate **Web & Backend Developer** from **Nepal**
+-  Currently studying **B.Sc.CSIT**
+-  Skilled in **JavaScript, Node.js,Express.js,mySQL,Prisma,mongoDB,React, HTML, CSS**
+-  Also into **UI/UX and Graphic Design**
+-  I build real-world projects & solutions using modern technologies
 
 
-## 📌 Featured Projects
-# Here are some of my important projects — check them out!
+## Here are some of my projects
 
-### 📂 Web & Backend
+# Web & Backend
 | Project | Description | Tech |
 |---------|-------------|------|
 | **Task Reporting Website** | Weekly task submission portal | HTML, CSS, JS |
@@ -30,27 +27,21 @@
 
 ---
 
-## 📫 Connect with Me
+##  Connect with Me
 <p align="center">
   <a href="https://www.linkedin.com/in/nirmal2003"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=LinkedIn&logoColor=white" /></a>
   <a href="https://www.facebook.com/nirmaldhakal2059"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@nirrach2059"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@nirrach2062"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" /></a>
   <a href="mailto:<nirmalbsccsit2@gmail.com>"><img alt="Email" src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-## 🏆 Achievements
-🎓 Completed SEO & Digital Patshala JavaScript studies  
-📜 Earned certifications in web and SEO skills  
-🏆 Built backend + UI/UX projects
+##  Achievements
+- Completed SEO & Digital Patshala JavaScript studies  
+- Earned certifications in web and SEO skills  
+- Built backend + UI/UX projects
 
 ---
 
-## 📌 Fun Facts
-- 🎧 I enjoy listening to music while coding
-- 📈 I am actively improving my coding skills..
-
----
-
-<p align="center">Thanks for visiting my profile! ⭐</p>
+<p align="center">Thanks for visiting my profile!</p>
