@@ -15,14 +15,6 @@
 
 ---
 
-## 🛠️ Skills & Tools
-| Languages | Frameworks & Libraries | Tools & Platforms |
-|-----------|------------------------|-------------------|
-| JavaScript | Node.js | Git & GitHub |
-| HTML & CSS | Express.js | VS Code |
-| SQL / NoSQL | Figma | Canva / Photoshop |
-
----
 
 ## 📌 Featured Projects
 # Here are some of my important projects — check them out!
@@ -40,7 +32,7 @@
 
 ## 📫 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/nirmal2059"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=LinkedIn&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/nirmal2003"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=LinkedIn&logoColor=white" /></a>
   <a href="https://www.facebook.com/nirmaldhakal2059"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" /></a>
   <a href="https://www.youtube.com/@nirrach2059"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" /></a>
   <a href="mailto:<nirmalbsccsit2@gmail.com>"><img alt="Email" src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white" /></a>
@@ -57,7 +49,7 @@
 
 ## 📌 Fun Facts
 - 🎧 I enjoy listening to music while coding
-- 📈 I am actively improving language and interview skills
+- 📈 I am actively improving my coding skills..
 
 ---
 
